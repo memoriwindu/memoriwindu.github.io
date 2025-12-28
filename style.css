@@ -1,0 +1,9 @@
+/* 
+This file is created to separate CSS from index.html as per user request.
+
+Note: The original index.html used Tailwind CSS utility classes directly within its JSX. 
+These classes are not valid standard CSS and cannot be directly extracted here.
+For proper styling with Tailwind CSS, a React project with Tailwind configuration is required.
+*/
+
+/* Add any global CSS here if needed, otherwise this file will primarily be a placeholder. */
